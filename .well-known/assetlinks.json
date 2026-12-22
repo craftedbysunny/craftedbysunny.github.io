@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.soulstream.app",
+      "sha256_cert_fingerprints": [
+        "96:0D:F3:58:75:79:FF:93:C8:57:CF:1B:6F:67:AF:00:26:68:2A:3F:88:3F:5F:BA:0C:8B:0A:64:B6:89:6F:B4"
+      ]
+    }
+  }
+]
