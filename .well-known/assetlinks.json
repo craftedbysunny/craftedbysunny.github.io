@@ -19,7 +19,8 @@
       "namespace": "android_app",
       "package_name": "com.soulstream.app.preview.analytics",
       "sha256_cert_fingerprints": [
-        "43:5E:B1:21:D2:F4:10:78:04:F2:73:62:7B:E5:6E:70:0A:77:92:F8:AE:EA:26:D5:99:07:5E:1B:25:84:77:54"
+        "43:5E:B1:21:D2:F4:10:78:04:F2:73:62:7B:E5:6E:70:0A:77:92:F8:AE:EA:26:D5:99:07:5E:1B:25:84:77:54",
+        "29:D1:A2:2F:8C:96:F0:F6:67:CD:A4:59:8F:DC:2B:F2:4C:BD:69:53:E5:40:C4:9C:3D:A9:7F:A0:9B:67:E0:C2"
       ]
     }
   }
