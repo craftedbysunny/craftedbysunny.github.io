@@ -10,5 +10,17 @@
         "96:0D:F3:58:75:79:FF:93:C8:57:CF:1B:6F:67:AF:00:26:68:2A:3F:88:3F:5F:BA:0C:8B:0A:64:B6:89:6F:B4"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.soulstream.app.preview.analytics",
+      "sha256_cert_fingerprints": [
+        "43:5E:B1:21:D2:F4:10:78:04:F2:73:62:7B:E5:6E:70:0A:77:92:F8:AE:EA:26:D5:99:07:5E:1B:25:84:77:54"
+      ]
+    }
   }
 ]
